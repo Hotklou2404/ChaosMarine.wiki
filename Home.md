@@ -4,7 +4,7 @@
 * Cog of Battle (from Vanilla)
 * Rusted Armor (from Retrash's Items)
 
-## Stats (version 1.6.1)
+## Stats
 * __Accuracy:__ 1.5
 * __AmmoCapacityMultiplier:__ 0.8
 * __Curse:__ 3
