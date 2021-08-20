@@ -6,7 +6,6 @@
 
 ## Stats
 * __Accuracy:__ 1.5
-* __AmmoCapacityMultiplier:__ 0.8
 * __Curse:__ 3
 * __Damage:__ 0.76
 * __DamageToBosses:__ 0.76
